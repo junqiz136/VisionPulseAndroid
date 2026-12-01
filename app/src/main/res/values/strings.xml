@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisionPulse AI</string>
+    <string name="default_prompt">監控目前畫面內容，當出現重要數據、條款風險、外語資訊或異常變化時，以繁體中文給出 50 字內的重點提醒與建議操作。</string>
+</resources>
